@@ -1,5 +1,3 @@
-Get think done
-
 ![GitHub Contributions](https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Minster23&stats=true)
 
 ---
@@ -34,5 +32,5 @@ Get think done
 
 ---
 Just make it done.
+![Mauzymice Boykisser GIF](https://tenor.com/view/mauzymice-mauzy-boykisser-gif-6310690632168156700)
 
-![Coding GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzFkanBpNDM2dzJwYnQ5ZGswZnkzaWRlMnpiN29mZTM2dDI0bjBvaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/GyMM5HbTjiMIUPsKmL/giphy.gif)
