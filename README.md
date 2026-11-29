@@ -32,5 +32,6 @@
 
 ---
 Just make it done.
-![Mauzymice Boykisser GIF](https://tenor.com/view/mauzymice-mauzy-boykisser-gif-6310690632168156700)
+
+![Mauzymice Boykisser GIF](https://media1.tenor.com/m/V5QTscnErhwAAAAC/mauzymice-mauzy.gif)
 
